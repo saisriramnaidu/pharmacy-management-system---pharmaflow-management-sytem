@@ -1,0 +1,6 @@
+{
+  "name": "PharmaCore - Pharmacy Management System",
+  "description": "Comprehensive pharmacy operations platform for medicine cataloging, batch inventory, FEFO tracking, point-of-sale billing, prescriptions, and historical analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
